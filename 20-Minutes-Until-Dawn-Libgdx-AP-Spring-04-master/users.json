@@ -1,0 +1,48 @@
+[
+{
+	"class": "com.tilldawn.Model.SaveData.User",
+	"username": "nikki",
+	"password": "1234",
+	"avatar": "hero4",
+	"weapon": "weapon1",
+	"time": "time1",
+	"answerToSecurityQuestion": "1",
+	"uploadedAvatarPath": ""
+},
+{
+	"class": "com.tilldawn.Model.SaveData.User",
+	"username": "helia",
+	"password": "2",
+	"avatar": "hero3",
+	"weapon": "weapon1",
+	"time": "time1",
+	"answerToSecurityQuestion": "4",
+	"uploadedAvatarPath": ""
+},
+{
+	"class": "com.tilldawn.Model.SaveData.User",
+	"username": "nnn",
+	"password": "12345",
+	"avatar": "hero1",
+	"weapon": "weapon1",
+	"time": "time1",
+	"score": 100,
+	"answerToSecurityQuestion": "",
+	"killCount": 4,
+	"mostSurvivalTime": 29.017311,
+	"uploadedAvatarPath": ""
+},
+{
+	"class": "com.tilldawn.Model.SaveData.User",
+	"username": "guest",
+	"password": "",
+	"avatar": "hero3",
+	"weapon": "weapon1",
+	"time": "time1",
+	"score": 38,
+	"answerToSecurityQuestion": "",
+	"killCount": 2,
+	"mostSurvivalTime": 19.187962,
+	"uploadedAvatarPath": ""
+}
+]
